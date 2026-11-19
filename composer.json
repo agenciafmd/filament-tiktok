@@ -1,0 +1,42 @@
+{
+    "name": "agenciafmd/laravel-tiktok",
+    "description": "TikTok - Agência F&MD",
+    "homepage": "https://github.com/agenciafmd/laravel-tiktok",
+    "keywords": [
+        "laravel",
+        "filament",
+        "tiktok",
+        "agenciafmd"
+    ],
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Agência F&MD",
+            "email": "dev@fmd.ag",
+            "homepage": "https://fmd.ag/",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": "^8.4",
+        "agenciafmd/filament-admix": "v1.x-dev|dev-master",
+        "laravel/framework": "^13.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Agenciafmd\\Tiktok\\": "src/",
+            "Agenciafmd\\Tiktok\\Database\\Factories\\": "database/factories/",
+            "Agenciafmd\\Tiktok\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Agenciafmd\\Tiktok\\Providers\\TiktokServiceProvider"
+            ]
+        }
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
